@@ -1,0 +1,10 @@
+{
+  "geode": "6.0.0",
+  "gd": {"win": "2.2091"},
+  "id": "tyjax9.cpslab",
+  "name": "CPS Lab",
+  "version": "v1.0.0",
+  "developer": "TYJAX9",
+  "description": "Un entrainement de clics original : 21 defis chronometres, de 1 a 21 CPS.",
+  "tags": ["offline", "utility"]
+}
